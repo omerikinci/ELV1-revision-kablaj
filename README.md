@@ -6,11 +6,11 @@
 
 | Dosya | İçerik |
 | --- | --- |
-| `ELV1-revision-konnektor-kutuphanesi.xml` | draw.io şekil kütüphanesi: 90 şekil, her terminal ayrı bağlantı noktası |
+| `ELV1-revision-konnektor-kutuphanesi.xml` | draw.io şekil kütüphanesi: 91 şekil, her terminal ayrı bağlantı noktası |
 | `ELV1-revision-konnektorler.drawio` | Bütün parçaların görünüş kataloğu (18 sayfa, kaynaklar dahil) |
 | `ELV1 revisionVoltage Selecter.drawio` | Voltaj seçici blok şeması |
 | `onizleme/` | Sayfaların PNG önizlemeleri |
-| `araclar/` | Kütüphaneyi ve kataloğu üreten Python betikleri, draw.io sürükleme testi |
+| `araclar/` | Kütüphaneyi ve kataloğu üreten Python betikleri, terminal kontrolü ve draw.io sürükleme testi |
 
 ## Kütüphaneyi draw.io'da açmak
 
@@ -33,7 +33,7 @@
 
 | Parça | Ne | Önizleme |
 | --- | --- | --- |
-| Xiamen Precise PCM2004D-FL-YBW-01 | 20×4 karakter LCD, 16 pin | [sayfa](onizleme/09-PCM2004D-FL-YBW-01.png) |
+| Xiamen Precise PCM2004D-FL-YBW-01 + I2C | 20×4 karakter LCD, arkasında PCF8574 I2C modülü · 4 pin: GND, VCC (+5 V), SDA, SCL | [sayfa](onizleme/09-PCM2004D-I2C.png) |
 | Karaköy AF40 | 16 mm metal yaylı buton, 1NO, vida terminal | [sayfa](onizleme/10-AF40.png) |
 | KLS L-KLS4-EC1101S-5A-L15-5 | Basmalı döner enkoder (A/C/B + D/E) | [sayfa](onizleme/11-L-KLS4-EC1101S-5A-L15-5.png) |
 | Karaköy BNC121 | İzoleli panel tipi dişi BNC | [sayfa](onizleme/12-BNC121.png) |
@@ -53,6 +53,7 @@ Diğer konnektör sayfaları: [üst](onizleme/01-ust-gorunus.png) · [ön](onizl
 - **AF123-6:** Ortak uçlar (A2, B2) ve I/II konumlarının hangi uca bağladığı tipik DPDT yapısına göre çizildi. Süreklilik ölçümüyle doğrula.
 - **LRS-50-24:** Terminal sırası üretici çiziminden alındı. V.ADJ ve LED konumu temsilidir.
 - **Güç girişi:** Arka görünüş ürün fotoğrafına göre çizildi. F (sigortalı L) yolunu ölçerek doğrula.
+- **LCD + I2C modülü:** Modül 41,5×19 mm kabul edildi; modül üzerindeki entegre, trimpot ve jumper konumları temsilidir. 4 pinli çıkışın sırasını modülün üzerindeki yazıdan doğrula.
 - **AF40:** Üretici çizimi yok; ölçüler eşdeğer ONPOW GQ16H-10'dan. Panel delmeden önce ölç.
 - **BNC121:** Üretici çizimi yok; ölçüler ve D-delik eşdeğer Amphenol 31-10-RFX'ten. Panel delmeden önce ölç.
 - **Enkoder:** KLS çizimi 20 mm milli varyantı gösterir; burç boyunu parçadan doğrula. A ile B yer değiştirirse dönüş yönü ters çıkar.
@@ -61,6 +62,8 @@ Diğer konnektör sayfaları: [üst](onizleme/01-ust-gorunus.png) · [ön](onizl
 - **DEGSON:** A/B eşleşme konum kodlarıdır. Kartın 1/2 numaralarıyla montaj öncesi eşleştir.
 
 ## Yeni parça eklemek
+
+Üretim sırası: `araclar/eski_konnektorler.py` (ilk 4 konnektör, sayfa 1–5) → `araclar/guc_parcalari.py .` (güç parçaları; 45. girdiden sonrasını siler, bu yüzden ardından mutlaka derle çalıştırılır) → `araclar/derle.py .` (diğer parçalar). Statik kontrol: `python3 araclar/kontrol.py ELV1-revision-konnektor-kutuphanesi.xml`.
 
 1. `araclar/parcalar/<ad>.py` içinde `PARCA` tanımla (biçim: `araclar/derle.py` açıklaması, şablon: `araclar/parcalar/_ornek.py`).
 2. `araclar/derle.py` içindeki `SIRA` listesine adı ekle.

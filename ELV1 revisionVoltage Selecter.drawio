@@ -1,0 +1,69 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="c9eFKATuxE7Fqa76-9l9">
+    <mxGraphModel dx="841" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kwASqpW9px_cljXV90O3-12" edge="1" parent="1" source="kwASqpW9px_cljXV90O3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="kwASqpW9px_cljXV90O3-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="3 konumlu buton&lt;br&gt;VOLTAJ SECICI" vertex="1">
+          <mxGeometry height="80" width="80" x="380" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-6" edge="1" parent="1" source="kwASqpW9px_cljXV90O3-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.016;entryY=0.702;entryDx=0;entryDy=0;entryPerimeter=0;" target="kwASqpW9px_cljXV90O3-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590.03" y="410.03" />
+              <mxPoint x="590.03" y="366.2" />
+            </Array>
+            <mxPoint x="580" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="20VDC" vertex="1">
+          <mxGeometry height="80" width="80" x="670" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.375;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="708.2" y="300.03" />
+              <mxPoint x="590.03" y="300.03" />
+              <mxPoint x="590.03" y="340.03" />
+            </Array>
+            <mxPoint x="708.2" y="270" as="sourcePoint" />
+            <mxPoint x="460" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-4" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="20VAC&lt;br&gt;(TRAFO CIKISI)" vertex="1">
+          <mxGeometry height="80" width="80" x="670" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-7" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="PCB" vertex="1">
+          <mxGeometry height="80" width="80" x="70" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="buraki buton cihazin arkasinda duracak" vertex="1">
+          <mxGeometry height="40" width="110" x="365" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-13" edge="1" parent="1" source="kwASqpW9px_cljXV90O3-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="kwASqpW9px_cljXV90O3-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-10" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="2 konumlu buton" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="buradaki buton cihazin onunde olucak" vertex="1">
+          <mxGeometry height="40" width="120" x="200" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-19" edge="1" parent="1" source="kwASqpW9px_cljXV90O3-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="kwASqpW9px_cljXV90O3-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-14" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="220AC" vertex="1">
+          <mxGeometry height="80" width="80" x="440" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-20" edge="1" parent="1" source="kwASqpW9px_cljXV90O3-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kwASqpW9px_cljXV90O3-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwASqpW9px_cljXV90O3-15" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="TRAFO" vertex="1">
+          <mxGeometry height="80" width="80" x="590" y="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

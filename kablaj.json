@@ -1,0 +1,7 @@
+{
+  "kutuphane": "ELV1-revision-konnektor-kutuphanesi.xml",
+  "katalog": "ELV1-revision-konnektorler.drawio",
+  "parcalar": "araclar/parcalar",
+  "sira": ["pcm2004d", "af40", "kls4_ec1101s", "bnc121", "banana", "xt60e_m", "af122", "kls1_181b", "kls1_151", "header_1x3"],
+  "taban": {"girdi": 45, "sayfa": 8}
+}

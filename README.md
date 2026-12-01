@@ -69,3 +69,8 @@ Diğer konnektör sayfaları: [üst](onizleme/01-ust-gorunus.png) · [ön](onizl
 2. `araclar/derle.py` içindeki `SIRA` listesine adı ekle.
 3. `python3 araclar/derle.py /tmp/cikti --sadece <ad>` ile dene, sonra `python3 araclar/derle.py .` ile repo dosyalarını üret.
 4. `araclar/qa.py` ile draw.io içinde her terminale kablo sürükleme testini çalıştır.
+
+## Skill
+
+Bu repodaki araçların genel hâli ayrı bir ajan skill'i olarak duruyor: [drawio-kablaj-skill](https://github.com/omerikinci/drawio-kablaj-skill). Repodaki `kablaj.json` sayesinde skill'in derleyicisi bu kütüphaneyi bayt bayt aynı üretir:
+`python3 <skill>/scripts/derle.py .`
